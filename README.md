@@ -30,12 +30,14 @@ um resumo curto de cada etapa (tratamento, preparação dos relatos, cruzamento 
 ## Perguntas
 
 1. Em qual horário e setor houve mais reclamação?
-  - R: 
+  - Ao analisar o mapa de calor, foi possível perceber que o horário entre 20h e 22h concentrou a maior quantidade de reclamações, sendo 22 dos 39 registros de problemas. A Praça de Alimentação foi o setor que mais chamou atenção nesse período, com 10 reclamações.
+    
 2. Qual foi o principal motivo das reclamações em cada local?
-  - R:
+  - De acordo com os relatos do público, foi possível perceber que cada setor apresentou dificuldades diferentes. No Bar Central, o principal problema foram as filas. No Bar Lagoa, as filas e as falhas nos pagamentos tiveram a mesma frequência. Já no Bar Palco Principal, os problemas com pagamentos foram os mais recorrentes, enquanto na Praça de Alimentação predominou a falta de estoque.
+    
 3. Onde e quando as reclamações coincidem com a queda nas vendas, ou seja, que problema mais fez o festival perder dinheiro?
-  - R:
-
+  - Ao comparar os dois mapas de calor, foi possível observar que, enquanto os bares apresentaram um aumento nas vendas entre 20h e 22h em relação ao horário anterior, a Praça de Alimentação apresentou uma queda no faturamento, passando de R$ 33.803,26 para R$ 27.538,66, uma redução de 18,53%.
+Essa queda de R$ 6.264,60 aconteceu justamente no horário em que o setor concentrou 10 reclamações. A falta de estoque foi o problema mais recorrente, seguida pelas filas e pelas dificuldades com pagamentos. Esses problemas podem ter contribuído para a desistência de compras e a redução das vendas, tornando a Praça de Alimentação, entre 20h e 22h, o ponto crítico do festival.
 
 O Resumo: os 5 campos do contrato de saída, iguais aos da aba Resumo.
 
