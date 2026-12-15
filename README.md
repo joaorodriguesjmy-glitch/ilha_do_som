@@ -6,6 +6,8 @@ _o nome de cada integrante e a trilha de cada um (Ciência de Dados ou Automaç�
  - Marcos do Amaral Moreira - Ciência de Dados
  - João Marcos Rodrigues Coelho - Ciência de Dados
  - Samuel Boas Araújo da Silva - Automação com IA
+ - Lanay Costa de Andrade - Ciência de Dados
+ - Amanda Cristina Roxo Felix - Ciência de Dados
 
 ## Ferramenta usada: 
 Python
