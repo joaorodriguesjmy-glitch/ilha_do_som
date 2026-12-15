@@ -2,9 +2,10 @@ O que o README.md precisa ter
 
 ## Squad
 _o nome de cada integrante e a trilha de cada um (Ciência de Dados ou Automação)_
- - Alexandre Ferreira de Oliveira - Ciencia de Dados
- - Marcos do Amaral Moreira - Ciencia de Dados
- - Joao Marcos Rodrigues Coelh0 - Ciencia de Dados
+ - Alexandre Ferreira de Oliveira - Ciëncia de Dados
+ - Marcos do Amaral Moreira - Ciência de Dados
+ - João Marcos Rodrigues Coelho - Ciência de Dados
+ - Samuel Boas Araújo da Silva - Automação com IA
 
 ## Ferramenta usada: 
 Python
