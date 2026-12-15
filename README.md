@@ -23,7 +23,16 @@ um resumo curto de cada etapa (tratamento, preparação dos relatos, cruzamento 
 ### Mapa de Calor 2
 ![Mapa 2](imagens/mapa-calor_setorEHorario.png)
 
-As respostas às 3 perguntas, cada uma com o número que a sustenta.
+
+## Perguntas
+
+1. Em qual horário e setor houve mais reclamação?
+  - R: 
+2. Qual foi o principal motivo das reclamações em cada local?
+  - R:
+3. Onde e quando as reclamações coincidem com a queda nas vendas, ou seja, que problema mais fez o festival perder dinheiro?
+  - R:
+
 
 O Resumo: os 5 campos do contrato de saída, iguais aos da aba Resumo.
 
