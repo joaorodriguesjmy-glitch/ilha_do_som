@@ -15,13 +15,13 @@ _o nome de cada integrante e a trilha de cada um (Ciência de Dados ou Automaç�
 * Link da planilha do Squad: [Planilha do Squad](https://docs.google.com/spreadsheets/d/1-W8MmwjMXUz2ZiQ1NLI_McpbJj8sbLp8H7FsRW-vFPc/edit)
 
 ## Como fizemos: 
-```
+
 1. **Tratamento das vendas:** Removemos as 6 linhas duplicadas da base bruta (restando 128 registros únicos somando R$ 225.993,47), padronizamos os nomes dos setores (`Bar Central`, `Bar Lagoa`, `Bar Palco Principal` e `Praça de Alimentação`) e das faixas horárias (`16h - 18h`, `18h - 20h`, `20h - 22h` e `22h - 00h`) e convertemos os valores monetários em texto (`R$ ...`) para número decimal.
 2. **Preparação dos relatos:** Convertemos a coluna `Data_Hora` para o formato de data e hora, criamos a coluna `faixa_horaria` e filtramos os relatos de problema (`Fila`, `Estoque` e `Pagamento`) nos 4 pontos de venda.
 3. **Cruzamento das bases e variação:** Agrupamos vendas e relatos por `setor` e `faixa_horaria`, unimos as tabelas e calculamos a variação percentual de faturamento de cada faixa em relação à faixa anterior do mesmo setor.
 4. **Mapas de calor:** Geramos dois mapas de calor (`setor` nas linhas e `faixa_horaria` nas colunas), um para o valor vendido em reais e outro para a quantidade de relatos de problema.
 
-```
+
 
 ### Mapa de Calor 1
 ![Mapa 1](imagens/mapa-calor_Problemas.png)
@@ -52,4 +52,4 @@ Essa queda de R$ 6.264,60 aconteceu justamente no horário em que o setor concen
 
 1. **Reforçar o estoque de pratos típicos na Praça de Alimentação antes das 20h**, onde o setor apresentou queda de **-18,5%** nas vendas e concentrou **10 relatos de problema** na faixa de **20h - 22h**, evitando que pratos como arroz de cuxá, camarão, peixe frito e caranguejo acabem no horário de maior procura[cite: 7, 10, 20].
 2. **Garantir redundância de internet/rede e contingência operacional para pagamentos e fichas entre 20h e 22h** na **Praça de Alimentação** e no **Bar Palco Principal**, reduzindo quedas de maquininhas, travamentos de sistema e transações recusadas no pico do festival[cite: 7, 10, 20].
-3. **Aumentar o número de caixas abertos e separar as filas de pagamento e retirada** no **Bar Central** e na **Praça de Alimentação** a partir das **18h/20h**, diminuindo o tempo de espera e as desistências de compra antes dos shows[cite: 7, 10, 20].
+3. **Aumentar o número de caixas abertos e separar as filas de pagamento e retirada** no **Bar Central** e na **Praça de Alimentação** a partir das **18h/20h**, diminuindo o tempo de espera e as desistências de compra antes dos shows
