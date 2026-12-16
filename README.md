@@ -1,7 +1,6 @@
 # Desafio 03: O Mistério do Festival Ilha do Som
 
 ## Squad
-_o nome de cada integrante e a trilha de cada um (Ciência de Dados ou Automação)_
  - Alexandre Ferreira de Oliveira - Ciëncia de Dados
  - Marcos do Amaral Moreira - Ciência de Dados
  - João Marcos Rodrigues Coelho - Ciência de Dados
