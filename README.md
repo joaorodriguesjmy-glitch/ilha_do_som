@@ -11,7 +11,7 @@
 ## Ferramenta usada: 
 
 * Python (`pandas`, `seaborn`, `matplotlib`) no Jupyter Notebook
-* Link da planilha do Squad: [Planilha do Squad](https://docs.google.com/spreadsheets/d/1-W8MmwjMXUz2ZiQ1NLI_McpbJj8sbLp8H7FsRW-vFPc/edit)
+* Link da planilha do Squad: [Planilha do Squad](https://docs.google.com/spreadsheets/d/1Owil8btU8-LmbRF9dnDMjX9teAgMfmNVqYhzS466Af8/edit?gid=941586111#gid=941586111)
 
 ## Como fizemos: 
 
