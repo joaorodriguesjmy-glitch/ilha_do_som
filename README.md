@@ -48,7 +48,7 @@ Essa queda de R$ 6.264,60 aconteceu justamente no horário em que o setor concen
 | :--- | :--- | :---: | :---: | :--- |
 | Praça de Alimentação, 20h - 22h | Estoque / Pagamento | 10 | -18,5% | 1) Reforçar o estoque de pratos típicos na Praça de Alimentação antes das 20h para evitar rupturas no horário de jantar; 2) Garantir redundância de rede e contingência para maquininhas, Pix e sistema de fichas entre 20h e 22h na Praça de Alimentação e nos bares; 3) Ampliar os caixas ativos e separar filas de compra e retirada nos horários de pico para reduzir desistências. |
 
-## Recomendaçoes
+## Recomendações
 
 1. **Reforçar o estoque de pratos típicos na Praça de Alimentação antes das 20h**, onde o setor apresentou queda de **-18,5%** nas vendas e concentrou **10 relatos de problema** na faixa de **20h - 22h**, evitando que pratos como arroz de cuxá, camarão, peixe frito e caranguejo acabem no horário de maior procura[cite: 7, 10, 20].
 2. **Garantir redundância de internet/rede e contingência operacional para pagamentos e fichas entre 20h e 22h** na **Praça de Alimentação** e no **Bar Palco Principal**, reduzindo quedas de maquininhas, travamentos de sistema e transações recusadas no pico do festival[cite: 7, 10, 20].
